@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound Bell — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="brand"><span id="brand-bell">🔔</span> TIDEBOUND&nbsp;BELL</div>
+    <div id="run-stats"></div>
+    <div id="top-actions">
+      <button id="btn-deck" class="top-btn" title="View your deck (D)">🂠 Deck <b id="deck-count">10</b></button>
+      <button id="btn-map" class="top-btn" title="View the tower map (M)">🗺 Map</button>
+      <button id="btn-help" class="top-btn" title="How to play (H)">? Help</button>
+      <button id="btn-restart" class="top-btn" title="Abandon this run and start a new one">↻ New run</button>
+    </div>
+  </header>
+  <main id="screen"></main>
+  <div id="overlay" hidden></div>
+  <div id="toast" hidden></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
